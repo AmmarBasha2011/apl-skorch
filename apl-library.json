@@ -1,19 +1,20 @@
 {
- "name": "skorch",
- "version": "1.0.0",
- "title": "مكتبة skorch للغة APL",
- "description": "بايتورش بواجهة scikit-learn. كلمات عربية للغة APL تلف حزمة skorch.",
- "entry": "skorch_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "skorch"
- ],
- "keywords": [
-  "apl",
-  "arabic",
-  "skorch"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-skorch",
- "package": "skorch"
+  "name": "skorch",
+  "version": "1.0.0",
+  "title": "مكتبة skorch للغة APL",
+  "description": "بايتورش بواجهة scikit-learn. كلمات عربية للغة APL تلف حزمة skorch. محتاجة torch (~2GB) بتتسطّب مع المكتبة.",
+  "entry": "skorch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "skorch",
+    "torch"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "skorch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-skorch",
+  "package": "skorch"
 }
