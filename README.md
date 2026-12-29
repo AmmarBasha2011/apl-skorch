@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة skorch للغة APL
 
 بايتورش بواجهة scikit-learn. كلمات عربية للغة APL تلف حزمة Python الحقيقية `skorch`.
